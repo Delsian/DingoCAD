@@ -1,0 +1,43 @@
+Part,Solids,BRep valid,Triangles,Bad edges,Folder
+Torso base plate,1,True,8084,0,STL
+Top Cover,1,True,3562,0,STL
+Hip servo Hub For Right Hand Side,1,True,15802,0,STL
+Hip servo Hub For Left Hand Side,1,True,11532,0,STL
+Front Plate,1,True,8604,0,STL
+Front structural support,1,True,4952,0,STL
+Torso Top Plate,1,True,7788,0,STL
+Rear structural support,1,True,4372,0,STL
+LCD screen holder,1,True,3732,0,STL
+Battery Latch thumbpiece,1,True,2834,0,STL
+Battery Holder flap base ACRYLIC,1,True,2400,0,STL
+Battery latch top cover,1,True,2444,0,STL
+Battery flap rod support,1,True,1596,0,STL
+Dingo Top Handle,1,True,23622,0,STL
+Dingo Stand,1,True,39176,0,STL
+Torso - rear support,1,True,2816,0,Review
+Torso - rear support upper,1,True,2520,0,Review
+Front black eyepiece,1,True,1780,0,STL
+RIGHT Motor Hub Double,1,True,10276,0,STL
+RIGHT Lower Leg simple,1,True,3542,0,STL
+RIGHT upper leg,1,True,6266,0,STL
+Upper leg bearing washer,1,True,1696,0,STL
+Servo CAM offset mod,1,True,2832,0,Review
+Foot low profile,1,True,10342,0,STL
+Leg servo washer plate,1,True,2516,0,STL
+MirrorRIGHT upper leg,1,True,6266,0,STL
+MirrorServo CAM offset mod,1,True,2832,0,Review
+MirrorLower Leg outer,1,True,3518,0,STL
+MirrorUpper leg bearing washer,1,True,1696,0,STL
+MirrorFoot low profile,1,True,10338,0,STL
+REAR fan mount,1,True,1008,0,STL
+fan housing,1,True,2812,0,STL
+RIGHT_FRONT fan mount,1,True,1172,0,STL
+Battery Holder Hinge Rod,1,True,276,0,STL
+Middle platform plate,1,True,6556,0,STL
+Middle Platform support V2,1,True,10800,0,STL
+IMU + Buck holder,1,True,4340,0,STL
+MirrorRIGHT_FRONT fan mount,1,True,1172,0,STL
+MirrorREAR fan mount,1,True,1008,0,STL
+MirrorRIGHT Motor Hub Double,1,True,10276,0,STL
+MirrorMiddle Platform support V2,1,True,10798,0,STL
+Back supports combined,1,True,5290,0,STL

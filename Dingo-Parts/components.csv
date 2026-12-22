@@ -1,0 +1,187 @@
+ID,Parent ID,Component,Bodies,Occurrences within parent
+0,,"Dingo Quadruped",0,0
+1,0,"Dingo Quadruped",0,1
+3,1,"Torso base plate",1,1
+5,1,"Top Cover",1,1
+7,1,"Right Side Hip Servo Assembly",0,1
+9,7,"Hip servo Hub For Right Hand Side",1,1
+11,7,"CLS6336 35kg servo",1,4
+14,1,"Left Side Hip Servo Assembly",0,1
+16,14,"Hip servo Hub For Left Hand Side",1,1
+20,1,"Front Plate",1,1
+22,1,"Front structural support",1,1
+24,1,"Torso Top Plate",1,1
+26,1,"Rear structural support",1,1
+28,1,"LCD screen holder",1,1
+30,1,"Battery Flap Assembly",0,1
+32,30,"Battery Latch thumbpiece",1,2
+34,30,"Battery Holder flap base ACRYLIC",1,1
+37,30,"Battery latch top cover",1,1
+39,30,"Battery flap rod support",1,1
+41,1,"Dingo Top Handle",1,1
+43,1,"Dingo Stand",1,1
+45,1,"Back supports combined",0,1
+47,45,"Torso - rear support",1,1
+49,45,"Torso - rear support upper",1,1
+51,45,"Raspberry Pi 4 Model B",0,2
+53,51,"Female USB Type C Connector, RPi4ModelB",1,1
+55,51,"2.54 mm DUPONT MALE PIN HEADER, IO, 2X20, RPi4ModelB",41,1
+57,51,"Female Micro HDMI Connector, RPi4ModelB",1,2
+59,51,"Broadcom BCM2711B0 CPU, RPi4ModelB",2,1
+61,51,"2.54 mm DUPONT MALE PIN HEADER, POE, 2X2, RPi4ModelB",5,1
+64,51,"PCB, RPi4ModelB",1,1
+66,51,"Gigabit Ethernet Port, RPi4ModelB",1,1
+68,51,"2X USB3.0 PORTS, RPi4ModelB",1,1
+70,51,"Cypress CYW43455 Wireless Module Cover, RPi4ModelB",1,1
+72,51,"Broadcom BCM54213PE Gigabit Ethernet Transceiver, RPi4ModelB",1,1
+74,51,"MxL7704 Universal PMIC, RPi4ModelB",1,1
+76,51,"91D77 D9WHV 778K, 4 GB LPDDR4 SDRAM, RPi4ModelB",1,1
+78,51,"SD Card Slot, RPi4ModelB",10,1
+80,51,"Camera Connector, RPi4ModelB",17,1
+82,51,"Microphone Plug, RPi4ModelB",5,1
+84,51,"Display Connector, RPi4ModelB",17,1
+86,51,"2X USB2.0 PORTS, RPi4ModelB",1,1
+88,51,"VIA VL805 PCIe USB 3.0 controller, RPi4ModelB",1,1
+90,1,"Front black eyepiece",1,1
+92,1,"684zz bearing 4x9x4mm",1,4
+97,1,"RIGHT Motor Hub Double",1,2
+100,1,"Servo Disc",1,6
+105,1,"MirrorCLS6336 35kg servo",1,8
+114,1,"RIGHT leg assembly",0,1
+116,114,"RIGHT Lower Leg simple",1,2
+118,114,"6705-ZZ 25x32x4mm bearing",1,3
+121,114,"RIGHT upper leg",1,2
+123,114,"Upper leg bearing washer",1,3
+125,114,"ISO 7040-M3-N_ISO 7040-M3-N",1,12
+127,114,"Hobbypark 25T Servohorn",1,2
+129,114,"Servo CAM offset mod",1,2
+131,114,"pull_joint_with_ball_142mm",0,3
+133,131,"ball_head_joint_25mm",1,2
+135,131,"ball_joint",1,8
+137,131,"m3_threaded_rod_120mm",1,1
+141,114,"Iinvisible_servo_reference_mount",1,3
+143,114,"Thust Bearing F4-10 4x10x4mm",1,6
+146,114,"pull_joint_with_ball_42mm",0,1
+149,146,"m3_threaded_rod_30mm",1,3
+151,146,"ball_head_joint_20mm",1,6
+155,114,"m4x5x6.4mm Threaded insert",1,7
+157,114,"AS 1420 - M4 x 25-N_AS 1420 - M4 x 25-N",1,4
+159,114,"AS-NZS 1427 PC- M3 x 20-N_AS-NZS 1427 PC- M3 x 20-N",1,12
+161,114,"ISO 4762 M3 x 8 - 8N_ISO 4762 M3 x 8 - 8N",1,12
+165,114,"ISO - 4036 - M3 - N_ISO - 4036 - M3 - N",1,16
+169,114,"ISO 4762 M3 x 6 - 6N_ISO 4762 M3 x 6 - 6N",1,4
+171,114,"Foot low profile",1,3
+175,114,"AS-NZS 1427 PC- M3 x 16-N_AS-NZS 1427 PC- M3 x 16-N",1,4
+177,114,"m3x4.2x4mm Threaded insert",1,62
+179,1,"RIGHT leg assembly",0,1
+193,179,"pull_joint_with_ball_42mm",0,1
+215,1,"Servo hub washer plate with inserts",0,4
+222,215,"Leg servo washer plate",1,1
+230,1,"AS 1420 - M2.5 x 12-N_AS 1420 - M2.5 x 12-N",1,32
+263,1,"MirrorRIGHT_rear leg assembly",0,1
+272,263,"MirrorHobbypark 25T Servohorn",1,2
+274,263,"MirrorServo Disc",1,2
+278,263,"MirrorRIGHT upper leg",1,2
+280,263,"MirrorServo CAM offset mod",1,2
+283,263,"MirrorLower Leg outer",1,2
+286,263,"pull_joint_with_ball_42mm",0,1
+304,1,"MirrorRIGHT_front leg assembly",0,1
+309,304,"MirrorIinvisible_servo_reference_mount",1,1
+311,304,"MirrorUpper leg bearing washer",1,1
+313,304,"MirrorThust Bearing F4-10 4x10x4mm",1,2
+316,304,"Mirrorm4x5x6.4mm Threaded insert",1,1
+320,304,"Mirrorpull_joint_with_ball_42mm",0,1
+322,320,"Mirrorball_joint",1,4
+325,320,"Mirrorball_head_joint_20mm",1,2
+327,320,"Mirrorm3_threaded_rod_30mm",1,1
+332,304,"Mirrorm3x4.2x4mm Threaded insert",1,1
+337,304,"MirrorFoot low profile",1,1
+347,304,"Mirror6705-ZZ 25x32x4mm bearing",1,1
+349,304,"Mirrorpull_joint_with_ball_142mm",0,1
+351,349,"Mirrorball_head_joint_25mm",1,2
+355,349,"Mirrorm3_threaded_rod_120mm",1,1
+358,1,"REAR fan mount",1,1
+360,1,"fan housing",1,2
+363,1,"6mm x 2mm disk magnet",1,8
+368,1,"RIGHT_FRONT fan mount",1,1
+374,1,"Fan AFB0605MC.stp",2,2
+377,1,"20mm M3 Standoff",1,4
+382,1,"Battery Holder Hinge Rod",1,1
+384,1,"Turnigy 4.0 LiPo",1,1
+386,1,"Middle platform plate",1,1
+388,1,"Middle Platform support V2",1,1
+391,1,"Estop_R13",1,1
+393,1,"on_off_switch",1,1
+395,1,"DC-DC Step Down Buck Converter CC-CV 300W 20A.step",0,1
+397,395,"heatsink.step",1,2
+399,395,"2-pin terminal_1.step",0,1
+401,399,"Arandela.step",1,4
+403,399,"Base.step",1,2
+405,399,"Tornillo.step",1,4
+408,399,"Terminal.step",1,4
+412,395,"inductor.step",0,1
+414,412,"Component25.step",1,1
+416,412,"Component22.step",1,1
+418,412,"Component31.step",1,1
+420,412,"Component35.step",1,1
+422,412,"Component16.step",1,1
+424,412,"Component24.step",1,1
+426,412,"Component20.step",1,1
+428,412,"Component23.step",1,1
+430,412,"Component29.step",1,1
+432,412,"Component17.step",1,1
+434,412,"Component21.step",1,1
+436,412,"Component28.step",1,1
+438,412,"Component26.step",1,1
+440,412,"Component19.step",1,1
+442,412,"Component27.step",1,1
+444,412,"Component18.step",1,1
+446,412,"Component30.step",1,1
+448,412,"Component32.step",1,1
+450,412,"Component33.step",1,1
+452,412,"Component12.step",1,1
+454,412,"Component14.step",1,1
+456,412,"Component11.step",1,1
+458,412,"Component13.step",1,1
+460,412,"Component34.step",1,1
+462,412,"Component15.step",1,1
+464,395,"2-pin terminal.step",0,1
+474,395,"pcb board.step",1,1
+476,395,"potentiometer.step",1,2
+478,395,"elco-a.step",1,2
+480,395,"elco-b.step",1,3
+486,395,"transistor.step",1,2
+488,395,"led.step",1,1
+490,395,"switch.step",1,1
+493,1,"DFR0918_3D_STP.stp",348,1
+495,1,"PCA9685",96,1
+497,1,"4A_Buck_converter",1,1
+499,1,"IMU + Buck holder",1,1
+501,1,"Dingo_PCB",111,1
+503,1,"Arduino NANO Terminal Adapter",394,1
+505,1,"arduino nano",47,1
+507,1,"Voltmeter_2,8_Display-3-Digi_DC 0V-100V_Red.stp",106,1
+509,1,"Adafruit IMU BNO055 Stemma.step",0,1
+511,509,"Board.step",1,1
+513,509,"10K.step",1,5
+515,509,"BNO055.step",31,1
+520,509,"GREEN.step",5,1
+522,509,"10K_1.step",1,2
+524,509,"10uF.step",1,2
+526,509,"32.768.step",1,1
+528,509,"1n4148.step",1,1
+530,509,"STEMMA_I2C_QT.step",1,2
+533,509,"AP2112K-3.3.step",1,1
+537,509,"BSS138.step",1,1
+540,1,"LCD Display",1,1
+597,1,"MirrorRIGHT_FRONT fan mount",1,1
+599,1,"MirrorREAR fan mount",1,1
+601,1,"ISO 4762 M2 x 12 - 12N_ISO 4762 M2 x 12 - 12N",1,3
+605,1,"ISO 4762 M3 x 20 - 20N_ISO 4762 M3 x 20 - 20N",1,26
+616,1,"ISO 4762 M3 x 10 - 10N_ISO 4762 M3 x 10 - 10N",1,14
+627,1,"ISO 7380 - M3 x 12 - 12N_ISO 7380 - M3 x 12 - 12N",1,8
+656,1,"ISO 7380 - M3 x 1 20 - 20N_ISO 7380 - M3 x 1 20 - 20N",1,8
+673,1,"ISO 4762 M3 x 12 - 12N_ISO 4762 M3 x 12 - 12N",1,4
+682,1,"ISO 4762 M3 x 25 - 25N_ISO 4762 M3 x 25 - 25N",1,2
+685,1,"MirrorRIGHT Motor Hub Double",1,2
+687,1,"MirrorMiddle Platform support V2",1,1
